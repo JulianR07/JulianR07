@@ -35,7 +35,7 @@ Systems Engineering student at **Universidad Distrital Francisco José de Caldas
 
 ## Featured Projects
 
-### 🌐 [https://github.com/Dizast3r/ChibchaWEB.git]
+### 🌐 [ChibchaWeb: sistema de gestión de hosting y dominios](https://github.com/Dizast3r/ChibchaWEB.git)*
 Final project for Databases: REST API built with Spring Boot, JdbcTemplate and PostgreSQL, with a web frontend in HTML, CSS and JavaScript.
 - Relational model with 11 tables, constraints, functions, triggers and views
 - Least-privilege database roles (DCL) and role-based access per user type
