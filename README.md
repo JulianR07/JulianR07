@@ -1,10 +1,10 @@
 # Hi there, I'm Julian 👋
 
-Systems Engineering student at **Universidad Distrital Francisco José de Caldas** (6th semester), focused on backend development with Java and databases.
+Systems Engineering student at **Universidad Distrital Francisco José de Caldas** (7th semester), focused on databases.
 
 ## About me
 
-- 🎓 Studying **Systems Engineering** at Universidad Distrital Francisco José de Caldas — currently in 6th semester.
+- 🎓 Studying **Systems Engineering** at Universidad Distrital Francisco José de Caldas — currently in 7th semester.
 - 💻 I build full stack web applications with **Spring Boot** on the backend and **HTML, CSS and JavaScript** on the frontend.
 - 🗄️ I enjoy database design: relational modeling, SQL, triggers, views and role-based permissions in **PostgreSQL**, plus graph databases with **Neo4j**.
 - 🌎 Languages: **Spanish** (native) · **English** (B1).
